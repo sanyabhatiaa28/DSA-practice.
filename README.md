@@ -105,6 +105,7 @@ A collection of LeetCode questions solved during placement prep.
 | [0876-middle-of-the-linked-list](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/0977-squares-of-a-sorted-array) |
 | [2460-apply-operations-to-an-array](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/2460-apply-operations-to-an-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/3884-first-matching-character-from-both-ends) |
 ## Linked List
 |  |
 | ------- |
@@ -180,6 +181,7 @@ A collection of LeetCode questions solved during placement prep.
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1816-truncate-sentence](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/1816-truncate-sentence) |
 | [3498-reverse-degree-of-a-string](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/3498-reverse-degree-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
