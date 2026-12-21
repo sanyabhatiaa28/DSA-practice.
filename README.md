@@ -180,6 +180,7 @@ A collection of LeetCode questions solved during placement prep.
 | [1021-remove-outermost-parentheses](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1816-truncate-sentence](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/1816-truncate-sentence) |
+| [1844-replace-all-digits-with-characters](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/1844-replace-all-digits-with-characters) |
 | [3498-reverse-degree-of-a-string](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
