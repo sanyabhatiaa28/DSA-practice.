@@ -6,6 +6,7 @@ A collection of LeetCode questions solved during placement prep.
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/0319-bulb-switcher) |
 | [0976-largest-perimeter-triangle](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/0976-largest-perimeter-triangle) |
 | [2427-number-of-common-factors](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/2427-number-of-common-factors) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -267,4 +268,8 @@ A collection of LeetCode questions solved during placement prep.
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/0976-largest-perimeter-triangle) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
