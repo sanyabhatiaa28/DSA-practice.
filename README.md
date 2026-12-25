@@ -7,6 +7,7 @@ A collection of LeetCode questions solved during placement prep.
 | ------- |
 | [0202-happy-number](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/0202-happy-number) |
 | [0319-bulb-switcher](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/0672-bulb-switcher-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/0976-largest-perimeter-triangle) |
 | [2427-number-of-common-factors](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/2427-number-of-common-factors) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions solved during placement prep.
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/0287-find-the-duplicate-number) |
 | [0389-find-the-difference](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/0672-bulb-switcher-ii) |
 ## Recursion
 |  |
 | ------- |
@@ -272,4 +274,12 @@ A collection of LeetCode questions solved during placement prep.
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/0319-bulb-switcher) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
