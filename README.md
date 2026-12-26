@@ -60,6 +60,7 @@ A collection of LeetCode questions solved during placement prep.
 | [2778-sum-of-squares-of-special-elements](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/2778-sum-of-squares-of-special-elements) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -81,6 +82,7 @@ A collection of LeetCode questions solved during placement prep.
 | [0819-most-common-word](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/0819-most-common-word) |
 | [0904-fruit-into-baskets](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/0904-fruit-into-baskets) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -133,6 +135,7 @@ A collection of LeetCode questions solved during placement prep.
 | [0976-largest-perimeter-triangle](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/0977-squares-of-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/2089-find-target-indices-after-sorting-array) |
+| [3842-toggle-light-bulbs](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
 | ------- |
@@ -140,6 +143,7 @@ A collection of LeetCode questions solved during placement prep.
 | [1260-shift-2d-grid](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/1260-shift-2d-grid) |
 | [2460-apply-operations-to-an-array](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/2460-apply-operations-to-an-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/sanyabhatiaa28/DSA-practice./tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
